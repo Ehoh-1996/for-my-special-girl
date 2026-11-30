@@ -743,14 +743,9 @@ function openLetter() {
   fireworks(15);
 }
 
-async function playMusic() {
-  try {
-    await music.play();
-    usingLocalMusic = true;
-    musicBtn.textContent = "🔊";
-  } catch {
-    musicPanel.classList.add("open");
-  }
+function playMusic() {
+  musicPanel.classList.add("open");
+  musicBtn.textContent = "🎵";
 }
 
 musicBtn.addEventListener("click", () => {
