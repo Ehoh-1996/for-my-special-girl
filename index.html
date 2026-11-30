@@ -1,750 +1,927 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#ffd9e7" />
-  <title>ถึงหนูคนเก่ง 💗</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>December for My Favorite Person 🎄</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  >
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&family=Prompt:wght@300;400;500&display=swap" rel="stylesheet">
 
-  <style>
-    :root {
-      --pink: #ff6f9f;
-      --pink-dark: #e84f86;
-      --pink-soft: #ffe0eb;
-      --cream: #fff9f5;
-      --text: #5d3d4c;
-      --white: rgba(255,255,255,.86);
-      --shadow: 0 18px 55px rgba(183, 89, 126, .18);
-    }
+<style>
+:root {
+  --cream: #fff9ed;
+  --green: #294c3b;
+  --red: #a64444;
+  --gold: #d4ad69;
+}
 
-    * {
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    body {
-      margin: 0;
-      min-height: 100vh;
-      overflow-x: hidden;
-      color: var(--text);
-      font-family: "Prompt", sans-serif;
-      background:
-        radial-gradient(circle at 15% 15%, rgba(255,255,255,.95) 0 4%, transparent 28%),
-        radial-gradient(circle at 85% 18%, rgba(255,221,235,.9) 0 8%, transparent 30%),
-        linear-gradient(180deg, #ffdbe8 0%, #fff4f8 42%, #fffaf6 100%);
-    }
+body {
+  margin: 0;
+  color: var(--green);
+  font-family: "Prompt", sans-serif;
+  background: linear-gradient(160deg, #f8f1e3, #e9eee5, #fff9ed);
+  overflow-x: hidden;
+}
 
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      opacity: .28;
-      background-image:
-        radial-gradient(circle, #ffffff 0 2px, transparent 2.5px),
-        radial-gradient(circle, #ffc6db 0 2px, transparent 2.5px);
-      background-size: 34px 34px, 48px 48px;
-      background-position: 0 0, 12px 16px;
-      z-index: 0;
-    }
+h1, h2, h3 {
+  font-family: "Mali", cursive;
+}
 
-    button {
-      font: inherit;
-    }
+h2 {
+  font-size: 1.5rem;
+}
 
-    .page {
-      position: relative;
-      z-index: 2;
-      width: min(100%, 480px);
-      margin: 0 auto;
-      padding: 18px 16px 56px;
-    }
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  transition: transform .2s;
+}
 
-    .hero {
-      min-height: 92vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      text-align: center;
-      padding: 26px 4px;
-    }
+button:active {
+  transform: scale(.94);
+}
 
-    .mini-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin: 0 auto 16px;
-      padding: 9px 14px;
-      border: 1px solid rgba(255,255,255,.75);
-      border-radius: 999px;
-      background: rgba(255,255,255,.58);
-      box-shadow: 0 8px 28px rgba(189, 98, 133, .12);
-      backdrop-filter: blur(12px);
-      font-size: .86rem;
-      color: #a04b6c;
-    }
+main {
+  width: min(100%, 480px);
+  margin: auto;
+  padding: 20px 18px 45px;
+  position: relative;
+  z-index: 2;
+}
 
-    .hero-emoji {
-      font-size: 4.6rem;
-      line-height: 1;
-      margin-bottom: 12px;
-      animation: heartbeat 1.7s ease-in-out infinite;
-      filter: drop-shadow(0 10px 20px rgba(255, 100, 150, .2));
-    }
+.hero {
+  min-height: 90svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
 
-    h1, h2, h3 {
-      font-family: "Mali", cursive;
-      margin: 0;
-    }
+.badge {
+  border: 1px solid #d8c6a5;
+  border-radius: 50px;
+  padding: 8px 16px;
+  font-size: .76rem;
+  letter-spacing: 2px;
+  background: #fffaf0;
+}
 
-    h1 {
-      font-size: clamp(2.1rem, 10vw, 3.35rem);
-      line-height: 1.25;
-      color: #c64d78;
-      text-shadow: 0 4px 0 rgba(255,255,255,.65);
-    }
+.hero h1 {
+  font-size: clamp(3rem, 12vw, 4.5rem);
+  line-height: 1.12;
+  margin: 24px 0 10px;
+}
 
-    .hero-text {
-      margin: 18px auto 0;
-      max-width: 360px;
-      font-size: 1rem;
-      line-height: 1.9;
-      color: #765162;
-    }
+.hero h1 span {
+  color: var(--red);
+}
 
-    .hero-text strong {
-      color: var(--pink-dark);
-    }
+.subtitle {
+  font-family: "Mali", cursive;
+  color: #87775f;
+}
 
-    .primary-btn,
-    .secondary-btn {
-      width: 100%;
-      border: 0;
-      cursor: pointer;
-      border-radius: 22px;
-      transition: transform .2s ease, box-shadow .2s ease, opacity .2s ease;
-    }
+.hero-tree {
+  font-size: 100px;
+  margin: 15px 0;
+  animation: sway 3s ease-in-out infinite;
+}
 
-    .primary-btn {
-      margin-top: 26px;
-      padding: 16px 20px;
-      color: #fff;
-      font-weight: 700;
-      font-size: 1rem;
-      background: linear-gradient(135deg, #ff7eaa, #ef5a91);
-      box-shadow: 0 16px 34px rgba(235, 87, 140, .28);
-    }
+.primary-btn {
+  background: var(--red);
+  color: white;
+  border-radius: 15px;
+  padding: 15px 25px;
+  box-shadow: 0 5px 0 #803737;
+  margin: 14px 0;
+}
 
-    .primary-btn:active,
-    .secondary-btn:active {
-      transform: scale(.97);
-    }
+.hint {
+  color: #9a8b72;
+  font-size: .75rem;
+}
 
-    .hint {
-      margin-top: 12px;
-      font-size: .78rem;
-      color: #aa7b8f;
-    }
+.card {
+  background: #fffdf5;
+  border: 1px solid #e3d7bd;
+  border-radius: 24px;
+  padding: 25px 20px;
+  margin: 25px 0;
+  text-align: center;
+  box-shadow: 0 12px 30px #42554312;
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .75s ease;
+}
 
-    .section {
-      margin-top: 22px;
-      opacity: 0;
-      transform: translateY(24px);
-      transition: .7s ease;
-    }
+.card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
 
-    .section.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
+.card p {
+  font-size: .93rem;
+  line-height: 1.9;
+}
 
-    .card {
-      position: relative;
-      overflow: hidden;
-      padding: 24px 20px;
-      border: 1px solid rgba(255,255,255,.9);
-      border-radius: 30px;
-      background: var(--white);
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(18px);
-    }
+.section-number {
+  color: #a08b67;
+  font-size: .72rem;
+  letter-spacing: 3px;
+}
 
-    .card::after {
-      content: "";
-      position: absolute;
-      width: 120px;
-      height: 120px;
-      top: -45px;
-      right: -45px;
-      border-radius: 50%;
-      background: rgba(255, 165, 197, .15);
-    }
+.envelope {
+  font-size: 100px;
+  background: transparent;
+  animation: bounce 2s infinite;
+}
 
-    .card h2 {
-      font-size: 1.55rem;
-      color: #c64d78;
-      line-height: 1.45;
-    }
+.letter {
+  display: none;
+  text-align: left;
+  padding: 20px;
+  background: #faf1dc;
+  border-radius: 12px;
+  border: 1px dashed #bca47a;
+  animation: appear .6s ease;
+}
 
-    .card p {
-      margin: 16px 0 0;
-      line-height: 1.9;
-      font-size: .96rem;
-    }
+.signature {
+  text-align: right;
+  font-family: "Mali", cursive;
+  color: var(--red);
+}
 
-    .signature {
-      margin-top: 18px;
-      text-align: right;
-      font-family: "Mali", cursive;
-      font-weight: 600;
-      color: #df5c8d;
-    }
+.gifts {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px 0;
+}
 
-    .reasons {
-      display: grid;
-      gap: 12px;
-      margin-top: 18px;
-    }
+.gift {
+  font-size: 45px;
+  background: #f5ebd8;
+  border-radius: 15px;
+  width: 88px;
+  height: 88px;
+}
 
-    .reason {
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      padding: 14px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, rgba(255,240,246,.95), rgba(255,255,255,.9));
-      border: 1px solid rgba(255, 194, 218, .55);
-    }
+.message-box {
+  min-height: 48px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #edf1e7;
+  color: var(--green);
+  font-family: "Mali", cursive;
+}
 
-    .reason-icon {
-      width: 38px;
-      height: 38px;
-      flex: 0 0 38px;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      background: #ffd9e7;
-      font-size: 1.2rem;
-    }
+.tree {
+  width: 240px;
+  height: 280px;
+  position: relative;
+  margin: 20px auto;
+}
 
-    .reason strong {
-      display: block;
-      margin-bottom: 3px;
-      color: #b94f75;
-    }
+.tree-level {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: solid transparent;
+  border-right: solid transparent;
+  border-bottom: solid #426d50;
+}
 
-    .reason span {
-      font-size: .88rem;
-      line-height: 1.6;
-      color: #795565;
-    }
+.level1 {
+  top: 22px;
+  border-width: 0 55px 85px;
+}
 
-    .secret-box {
-      text-align: center;
-    }
+.level2 {
+  top: 65px;
+  border-width: 0 85px 115px;
+}
 
-    .secondary-btn {
-      margin-top: 18px;
-      padding: 14px 18px;
-      color: #c14f79;
-      font-weight: 700;
-      background: #fff0f6;
-      border: 1px solid #ffc9dd;
-    }
+.level3 {
+  top: 120px;
+  border-width: 0 115px 130px;
+}
 
-    .secret-message {
-      display: none;
-      margin-top: 16px;
-      padding: 16px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, #ffe8f0, #fff8fb);
-      color: #a13d64;
-      font-family: "Mali", cursive;
-      font-weight: 600;
-      line-height: 1.8;
-      animation: pop .45s ease;
-    }
+.trunk {
+  width: 32px;
+  height: 35px;
+  background: #937353;
+  position: absolute;
+  bottom: 6px;
+  left: 104px;
+}
 
-    .answer-grid {
-      display: grid;
-      gap: 12px;
-      margin-top: 20px;
-    }
+.tree-star {
+  position: absolute;
+  top: 0;
+  left: 103px;
+  color: #d5a749;
+  font-size: 35px;
+  z-index: 5;
+}
 
-    .answer-btn {
-      padding: 14px 16px;
-      border: 0;
-      border-radius: 18px;
-      font-weight: 700;
-      cursor: pointer;
-    }
+.bulb {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #aeb9a5;
+  border: 2px solid #e2e9dc;
+  z-index: 6;
+}
 
-    .answer-btn.yes {
-      color: #fff;
-      background: linear-gradient(135deg, #ff77a6, #ea558b);
-      box-shadow: 0 10px 25px rgba(236, 86, 139, .23);
-    }
+.bulb.lit {
+  background: var(--light);
+  box-shadow: 0 0 18px 7px var(--light);
+  animation: glow 1.5s infinite alternate;
+}
 
-    .answer-btn.more {
-      color: #b74970;
-      background: #fff0f5;
-      border: 1px solid #ffc7db;
-    }
+.cat {
+  margin: 15px auto;
+  width: 150px;
+  height: 145px;
+  position: relative;
+  cursor: pointer;
+  background: transparent;
+}
 
-    .final-response {
-      display: none;
-      margin-top: 18px;
-      padding: 18px;
-      text-align: center;
-      border-radius: 22px;
-      background: #fff3f8;
-      color: #b54670;
-      font-family: "Mali", cursive;
-      font-weight: 700;
-      line-height: 1.8;
-      animation: pop .45s ease;
-    }
+.cat-face {
+  position: absolute;
+  width: 125px;
+  height: 100px;
+  left: 12px;
+  top: 38px;
+  background: #a2a5ab;
+  border-radius: 50%;
+}
 
-    .footer {
-      margin-top: 28px;
-      text-align: center;
-      font-size: .78rem;
-      color: #a47b8b;
-    }
+.ear {
+  position: absolute;
+  background: #a2a5ab;
+  width: 45px;
+  height: 55px;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
 
-    .floating-heart {
-      position: fixed;
-      bottom: -40px;
-      pointer-events: none;
-      z-index: 1;
-      animation: floatUp linear forwards;
-      filter: drop-shadow(0 5px 8px rgba(218, 79, 128, .18));
-    }
+.ear.left {
+  left: 15px;
+  top: 12px;
+  transform: rotate(-22deg);
+}
 
-    .tap-heart {
-      position: fixed;
-      z-index: 999;
-      pointer-events: none;
-      font-size: 24px;
-      animation: tapBurst .85s ease-out forwards;
-    }
+.ear.right {
+  right: 15px;
+  top: 12px;
+  transform: rotate(22deg);
+}
 
-    .modal {
-      position: fixed;
-      inset: 0;
-      z-index: 1000;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      background: rgba(84, 44, 61, .28);
-      backdrop-filter: blur(8px);
-    }
+.cat-eyes {
+  position: absolute;
+  width: 100%;
+  top: 30px;
+  font-size: 24px;
+  color: #343b3a;
+}
 
-    .modal.show {
-      display: flex;
-    }
+.cat-nose {
+  position: absolute;
+  top: 54px;
+  width: 100%;
+  color: #f3b6bb;
+}
 
-    .modal-card {
-      width: min(100%, 410px);
-      padding: 28px 22px;
-      text-align: center;
-      border-radius: 30px;
-      background: #fffafd;
-      box-shadow: 0 30px 80px rgba(112, 44, 71, .24);
-      animation: pop .4s ease;
-    }
+.scarf {
+  position: absolute;
+  bottom: 0;
+  left: 25px;
+  width: 100px;
+  height: 22px;
+  background: var(--red);
+  border-radius: 15px;
+}
 
-    .modal-card .big {
-      font-size: 3.6rem;
-    }
+.wish-star {
+  font-size: 85px;
+  background: transparent;
+  animation: glow 2s infinite alternate;
+}
 
-    .modal-card h2 {
-      margin-top: 8px;
-      color: #c84d79;
-      font-size: 1.55rem;
-    }
+.music-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 30;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #fffdf5;
+  box-shadow: 0 4px 15px #0002;
+  font-size: 19px;
+}
 
-    .modal-card p {
-      margin: 14px 0 0;
-      line-height: 1.8;
-      color: #745161;
-    }
+.music-panel {
+  display: none;
+  position: fixed;
+  top: 75px;
+  right: 15px;
+  width: min(320px, 90vw);
+  background: #fffdf5;
+  border-radius: 18px;
+  padding: 12px;
+  box-shadow: 0 8px 25px #0002;
+  z-index: 30;
+}
 
-    .close-btn {
-      width: 100%;
-      margin-top: 20px;
-      padding: 14px 18px;
-      border: 0;
-      border-radius: 18px;
-      color: #fff;
-      font-weight: 700;
-      background: linear-gradient(135deg, #ff78a7, #ec568c);
-      cursor: pointer;
-    }
+.music-panel.open {
+  display: block;
+}
 
-    @keyframes heartbeat {
-      0%, 100% { transform: scale(1) rotate(-2deg); }
-      50% { transform: scale(1.1) rotate(2deg); }
-    }
+.music-panel a {
+  color: var(--green);
+  font-size: .8rem;
+}
 
-    @keyframes pop {
-      0% { transform: scale(.86); opacity: 0; }
-      100% { transform: scale(1); opacity: 1; }
-    }
+.final-note {
+  display: none;
+  animation: appear .8s ease;
+  background: #f5ecda;
+  padding: 20px;
+  border-radius: 15px;
+}
 
-    @keyframes floatUp {
-      from {
-        transform: translateY(0) rotate(0deg);
-        opacity: 0;
-      }
-      12% { opacity: .85; }
-      to {
-        transform: translateY(-115vh) rotate(360deg);
-        opacity: 0;
-      }
-    }
+.snow {
+  position: fixed;
+  top: -25px;
+  color: white;
+  text-shadow: 0 0 3px #b7c4be;
+  pointer-events: none;
+  z-index: 1;
+  animation: snowfall linear forwards;
+}
 
-    @keyframes tapBurst {
-      from {
-        transform: translate(-50%, -50%) scale(.5);
-        opacity: 1;
-      }
-      to {
-        transform: translate(-50%, -140%) scale(1.7) rotate(25deg);
-        opacity: 0;
-      }
-    }
+.sparkle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 100;
+  animation: sparkle .9s ease forwards;
+}
 
-    @media (min-width: 700px) {
-      .page {
-        padding-top: 28px;
-      }
+footer {
+  text-align: center;
+  color: #92856e;
+  font-size: .76rem;
+  line-height: 2;
+}
 
-      .hero {
-        min-height: 88vh;
-      }
-    }
+@keyframes snowfall {
+  to {
+    transform: translate(65px, 110vh) rotate(360deg);
+    opacity: .2;
+  }
+}
 
-    @media (prefers-reduced-motion: reduce) {
-      * {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        scroll-behavior: auto !important;
-      }
-    }
-  </style>
+@keyframes sparkle {
+  to {
+    transform: translate(-50%, -85px) scale(.2);
+    opacity: 0;
+  }
+}
+
+@keyframes sway {
+  0%,100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+@keyframes glow {
+  to { filter: brightness(1.25); }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .card {
+    opacity: 1;
+    transform: none;
+  }
+
+  .snow, .sparkle {
+    display: none;
+  }
+}
+</style>
 </head>
 
 <body>
-  <main class="page">
-    <section class="hero">
-      <div class="mini-badge">💌 มีข้อความถึงหนูหนึ่งฉบับ</div>
-      <div class="hero-emoji">💗</div>
 
-      <h1>ถึงหนูคนสวย<br>และคนเก่งของพี่</h1>
+<button class="music-btn" id="musicBtn"
+  aria-label="เครื่องเล่นเพลง">🎵</button>
 
-      <p class="hero-text">
-        วันนี้อาจจะเหนื่อยนิดหน่อย<br>
-        แต่หนูทำดีที่สุดแล้วนะ<br>
-        <strong>มีคนทางนี้คอยเป็นกำลังใจให้อยู่เสมอ</strong>
-      </p>
+<div class="music-panel" id="musicPanel">
+  <iframe
+    src="https://open.spotify.com/embed/track/1RMJOxR6GRPsBHL8qeC2ux"
+    width="100%"
+    height="152"
+    style="border:0;border-radius:12px"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    title="Best Part - Spotify"
+    loading="lazy">
+  </iframe>
 
-      <button class="primary-btn" id="openMessageBtn">
-        เปิดอ่านข้อความจากคนที่ชอบหนู 🤭
-      </button>
+  <a href="https://open.spotify.com/search/Best%20Part%20Daniel%20Caesar"
+     target="_blank" rel="noopener">
+    ฟัง Best Part บน Spotify ♫
+  </a>
+</div>
 
-      <div class="hint">แตะตรงไหนของหน้าจอก็มีหัวใจนะ</div>
-    </section>
+<main>
 
-    <section class="section" id="messageSection">
-      <div class="card">
-        <h2>หนูไม่ต้องเก่งตลอดเวลาก็ได้นะ 🌷</h2>
+  <section class="hero">
 
-        <p>
-          ไม่ว่าวันนี้หนูจะเจอเรื่องเหนื่อยแค่ไหน
-          อยากให้รู้ไว้ว่า หนูทำดีที่สุดแล้วจริง ๆ
-        </p>
+    <div class="badge">✦ DECEMBER WITH YOU ✦</div>
 
-        <p>
-          พักบ้างก็ได้ งอแงบ้างก็ได้
-          ไม่ต้องแบกทุกอย่างเอาไว้คนเดียว
-          เพราะอย่างน้อยก็ยังมีพี่
-          ที่พร้อมฟังและคอยอยู่ข้าง ๆ หนูนะ
-        </p>
+    <h1>Hello,<br><span>December.</span></h1>
 
-        <p>
-          แล้วก็อย่าลืมยิ้มเยอะ ๆ ด้วย
-          เพราะเวลาหนูยิ้มแล้วน่ารักมาก
-          จนคนทางนี้ใจไม่ค่อยดีเลย 🤭
-        </p>
+    <div class="subtitle">for my favorite human ♡</div>
 
-        <div class="signature">— จากคนที่เป็นห่วงหนู 💗</div>
-      </div>
-    </section>
+    <div class="hero-tree">🎄</div>
 
-    <section class="section">
-      <div class="card">
-        <h2>ทำไมหนูถึงน่ารักขนาดนี้นะ</h2>
+    <p>
+      เดือนสุดท้ายของปีแล้วนะ<br>
+      มีอะไรเล็ก ๆ น้อย ๆ ตั้งใจทำมาให้ด้วย
+    </p>
 
-        <div class="reasons">
-          <div class="reason">
-            <div class="reason-icon">✨</div>
-            <div>
-              <strong>หนูเก่งกว่าที่คิด</strong>
-              <span>ถึงบางวันจะไม่มั่นใจ แต่สำหรับพี่ หนูเก่งมากจริง ๆ</span>
-            </div>
-          </div>
+    <button class="primary-btn" onclick="startJourney()">
+      ไปเปิดดูกันเถอะ 💌
+    </button>
 
-          <div class="reason">
-            <div class="reason-icon">🌸</div>
-            <div>
-              <strong>รอยยิ้มของหนูน่ารักมาก</strong>
-              <span>แค่เห็นหนูยิ้ม วันธรรมดาของเราก็ดีขึ้นแล้ว</span>
-            </div>
-          </div>
+    <div class="hint">แตะตรงไหนก็มีประกายดาวนะ ✨</div>
 
-          <div class="reason">
-            <div class="reason-icon">💬</div>
-            <div>
-              <strong>คุยกับหนูแล้วมีความสุข</strong>
-              <span>ชื่อของหนูเป็นหนึ่งในการแจ้งเตือนที่เราอยากเห็นที่สุดเลย</span>
-            </div>
-          </div>
+  </section>
 
-          <!-- <div class="reason">
-            <div class="reason-icon">💞</div>
-            <div>
-              <strong>หนูน่ารักแบบผิดกฎหมาย</strong>
-              <span>ถ้าน่ารักกว่านี้อีกนิด เราคงต้องแจ้งตำรวจแล้วนะ</span>
-            </div>
-          </div> -->
-        </div>
-      </div>
-    </section>
+  <section class="card" id="letterSection">
 
-    <section class="section">
-      <div class="card secret-box">
-        <h2>มีเรื่องอยากกระซิบหน่อย</h2>
-        <p>แต่หนูต้องกดปุ่มเองนะ ถึงจะได้อ่าน 🤭</p>
+    <div class="section-number">01 — A LITTLE LETTER</div>
 
-        <button class="secondary-btn" id="secretBtn">
-          กดตรงนี้สิ ที่รัก 💗
-        </button>
+    <h2>จดหมายถึงคนโปรด</h2>
 
-        <div class="secret-message" id="secretMessage">
-          แกล้งเรียกเฉย ๆ นะ...<br>
-          แต่ถ้าหนูไม่ติด เราจะเรียกบ่อย ๆ แล้วนะ 😳
-        </div>
-      </div>
-    </section>
+    <button class="envelope" id="envelope"
+      onclick="openLetter()" aria-label="เปิดจดหมาย">💌</button>
 
-    <section class="section">
-      <div class="card">
-        <h2>สุดท้ายนี้ อยากบอกหนูว่า...</h2>
+    <p id="letterHint">ลองกดเปิดซองดูสิ</p>
 
-        <p>
-          ดูแลตัวเองดี ๆ กินข้าวให้ตรงเวลา
-          พักผ่อนเยอะ ๆ และอย่าฝืนตัวเองมากเกินไปนะ
-        </p>
+    <div class="letter" id="letter">
 
-        <p>
-          เพราะมีคนทางนี้เป็นห่วงหนู
-          มากกว่าที่พูดออกไปอีก
-        </p>
+      <h3>ถึงหนูคนโปรดของพี่ 🤍</h3>
 
-        <p>
-          ตอนนี้อาจจะยังไม่ได้เป็นแฟนกัน
-          แต่เราก็กำลังตั้งใจจีบหนูอยู่นะ 💌
-        </p>
-
-        <div class="answer-grid">
-          <button class="answer-btn yes" data-answer="yes">
-            อนุญาตให้จีบต่อ 💗
-          </button>
-
-          <button class="answer-btn more" data-answer="more">
-            จีบต่อได้ แต่ต้องเก่งกว่านี้ 🤭
-          </button>
-        </div>
-
-        <div class="final-response" id="finalResponse"></div>
-      </div>
-    </section>
-
-    <div class="footer">
-      เว็บนี้สร้างขึ้นมาเพื่อให้หนูยิ้มโดยเฉพาะ 🌷
-    </div>
-  </main>
-
-  <div class="modal" id="messageModal">
-    <div class="modal-card">
-      <div class="big">💌</div>
-      <h2>สำหรับหนูคนพิเศษ</h2>
       <p>
-        ต่อให้วันนี้จะเหนื่อยแค่ไหน<br>
-        ขอให้ข้อความนี้ช่วยเพิ่มรอยยิ้มให้หนูได้นิดหนึ่งนะ
+        สุขสันต์เดือนธันวานะ เจ้าคนโปรด
+        เผลอแป๊บเดียวก็เดินทางมาถึงเดือนสุดท้ายของปีแล้ว
       </p>
-      <button class="close-btn" id="closeModalBtn">รับกำลังใจแล้ว 💗</button>
+
+      <p>
+        พี่ขอให้เดือนนี้เป็นเดือนที่ใจดีกับหนู
+        ขอให้กินอิ่ม นอนหลับ มีเรื่องให้ยิ้มเยอะ ๆ
+        และเจอเรื่องน่าปวดหัวน้อยลงนะ
+      </p>
+
+      <p>
+        วันไหนเหนื่อยก็พักบ้าง
+        ไม่ต้องเก่งทุกวันก็ได้
+        แค่เป็นหนูในแบบที่หนูเป็นก็เพียงพอแล้ว
+      </p>
+
+      <p>
+        ไม่รู้ว่าจะให้อะไรดี
+        เลยตั้งใจทำเว็บนี้มาให้แทน
+        ห้ามขำนะ 55555
+      </p>
+
+      <p>
+        ขอให้โลกใจดีกับหนูเยอะ ๆ นะ :)
+      </p>
+
+      <div class="signature">
+        — จากคนที่เป็นห่วงหนูเสมอ
+      </div>
+
     </div>
-  </div>
 
-  <script>
-    const openMessageBtn = document.getElementById("openMessageBtn");
-    const modal = document.getElementById("messageModal");
-    const closeModalBtn = document.getElementById("closeModalBtn");
-    const messageSection = document.getElementById("messageSection");
-    const secretBtn = document.getElementById("secretBtn");
-    const secretMessage = document.getElementById("secretMessage");
-    const finalResponse = document.getElementById("finalResponse");
+  </section>
 
-    openMessageBtn.addEventListener("click", () => {
-      modal.classList.add("show");
+  <section class="card">
 
-      if (navigator.vibrate) {
-        navigator.vibrate(40);
-      }
-    });
+    <div class="section-number">02 — LITTLE SURPRISES</div>
 
-    closeModalBtn.addEventListener("click", () => {
-      modal.classList.remove("show");
-      messageSection.scrollIntoView({ behavior: "smooth", block: "center" });
-    });
+    <h2>ของขวัญสำหรับหนู 🎁</h2>
 
-    modal.addEventListener("click", (event) => {
-      if (event.target === modal) {
-        modal.classList.remove("show");
-      }
-    });
+    <p>เลือกเปิดได้เลย ให้ทุกกล่องเลยค้าบ</p>
 
-    secretBtn.addEventListener("click", () => {
-      secretMessage.style.display = "block";
-      secretBtn.textContent = "เรียกที่รักอีกได้ไหม 🤭";
+    <div class="gifts">
 
-      createHeartBurst(
-        window.innerWidth / 2,
-        window.innerHeight / 2
-      );
-    });
+      <button class="gift" onclick="openGift(0, this)">🎁</button>
 
-    document.querySelectorAll("[data-answer]").forEach((button) => {
-      button.addEventListener("click", () => {
-        const answer = button.dataset.answer;
+      <button class="gift" onclick="openGift(1, this)">🎁</button>
 
-        finalResponse.style.display = "block";
+      <button class="gift" onclick="openGift(2, this)">🎁</button>
 
-        if (answer === "yes") {
-          finalResponse.innerHTML =
-            "รับทราบครับหนู 💗<br>งั้นจากนี้ขออนุญาตจีบแบบตั้งใจเลยนะ";
-        } else {
-          finalResponse.innerHTML =
-            "ได้เลยครับที่รัก 🤭<br>สัญญาว่าจะตั้งใจจีบให้หนูยิ้มเยอะกว่านี้";
-        }
+    </div>
 
-        for (let i = 0; i < 22; i++) {
-          setTimeout(() => {
-            createHeart(
-              Math.random() * window.innerWidth,
-              window.innerHeight + 20,
-              true
-            );
-          }, i * 70);
-        }
+    <div class="message-box" id="giftMessage">
+      มีความปรารถนาดีซ่อนอยู่ข้างใน ♡
+    </div>
 
-        if (navigator.vibrate) {
-          navigator.vibrate([40, 30, 60]);
-        }
+  </section>
+
+  <section class="card">
+
+    <div class="section-number">03 — LIGHT UP DECEMBER</div>
+
+    <h2>แต่งต้นคริสต์มาสด้วยกัน 🎄</h2>
+
+    <p>ลองเปิดไฟให้ครบทั้ง 6 ดวงนะ</p>
+
+    <div class="tree">
+
+      <div class="trunk"></div>
+
+      <div class="tree-level level1"></div>
+      <div class="tree-level level2"></div>
+      <div class="tree-level level3"></div>
+
+      <div class="tree-star">★</div>
+
+      <button class="bulb"
+        aria-label="เปิดไฟดวงที่ 1"
+        style="top:85px;left:112px;--light:#ffe394"></button>
+
+      <button class="bulb"
+        aria-label="เปิดไฟดวงที่ 2"
+        style="top:135px;left:77px;--light:#ff9d91"></button>
+
+      <button class="bulb"
+        aria-label="เปิดไฟดวงที่ 3"
+        style="top:145px;left:150px;--light:#a7dfff"></button>
+
+      <button class="bulb"
+        aria-label="เปิดไฟดวงที่ 4"
+        style="top:195px;left:45px;--light:#ffe394"></button>
+
+      <button class="bulb"
+        aria-label="เปิดไฟดวงที่ 5"
+        style="top:210px;left:112px;--light:#ffa7c4"></button>
+
+      <button class="bulb"
+        aria-label="เปิดไฟดวงที่ 6"
+        style="top:193px;left:177px;--light:#d2ffb3"></button>
+
+    </div>
+
+    <div class="message-box" id="treeMessage">
+      เปิดไฟแล้ว 0/6 ดวง
+    </div>
+
+  </section>
+
+  <section class="card">
+
+    <div class="section-number">04 — CAT SUPPORT SERVICE</div>
+
+    <h2>หน่วยแมวให้กำลังใจ 🐾</h2>
+
+    <p>บริการให้กำลังใจฟรี ไม่คิดค่าขนมแมว</p>
+
+    <button class="cat" onclick="catTalk()"
+      aria-label="แตะน้องแมวเพื่อรับกำลังใจ">
+
+      <div class="ear left"></div>
+      <div class="ear right"></div>
+
+      <div class="cat-face">
+        <div class="cat-eyes">●　●</div>
+        <div class="cat-nose">ᵕ</div>
+      </div>
+
+      <div class="scarf"></div>
+
+    </button>
+
+    <div class="message-box" id="catMessage">
+      แตะหัวแมวเพื่อรับพลังงานดี ๆ
+    </div>
+
+  </section>
+
+  <section class="card">
+
+    <div class="section-number">05 — MAKE A WISH</div>
+
+    <h2>ดาวอธิษฐานของหนู</h2>
+
+    <p>
+      ลองหลับตาแล้วขอพรสักหนึ่งข้อ<br>
+      จากนั้นกดที่ดาวได้เลย
+    </p>
+
+    <button class="wish-star" onclick="makeWish()">⭐</button>
+
+    <div class="message-box" id="wishMessage">
+      ขอพรได้หนึ่งครั้ง แต่เป็นห่วงได้ทุกวันนะ
+    </div>
+
+  </section>
+
+  <section class="card">
+
+    <div class="section-number">06 — ONE LAST THING</div>
+
+    <h2>อีกเรื่องหนึ่งก่อนจะไป...</h2>
+
+    <p>มีข้อความสุดท้ายอยากฝากไว้กับหนู</p>
+
+    <button class="primary-btn" onclick="finalSurprise()">
+      เปิดอ่านข้อความสุดท้าย 🤍
+    </button>
+
+    <div class="final-note" id="finalNote">
+
+      <h3>To my favorite person,</h3>
+
+      <p>
+        ขอบคุณที่เป็นเรื่องราวดี ๆ
+        เรื่องหนึ่งของปีนี้นะ
+      </p>
+
+      <p>
+        ขอให้เดือนธันวาคมของหนู
+        เต็มไปด้วยความอบอุ่น ความสุข
+        และสิ่งที่หนูรัก
+      </p>
+
+      <p>
+        ไม่รู้ว่าปีหน้าจะเป็นยังไง
+        แต่พี่หวังว่าจะยังได้เห็นหนูยิ้ม
+        และได้คอยส่งกำลังใจให้หนูแบบนี้ไปเรื่อย ๆ
+      </p>
+
+      <h3 style="color:#a64444">
+        Merry everything,<br>
+        my favorite human. 🎄🤍
+      </h3>
+
+    </div>
+
+  </section>
+
+  <footer>
+    Made with love, especially for you.<br>
+    ♡ December 2026 ♡
+  </footer>
+
+</main>
+
+<!-- ใส่ไฟล์เพลงเฉพาะกรณีที่มีสิทธิ์เผยแพร่ -->
+<audio id="music" loop preload="none">
+  <source src="music/best-part.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const music = document.getElementById("music");
+const musicBtn = document.getElementById("musicBtn");
+const musicPanel = document.getElementById("musicPanel");
+
+let usingLocalMusic = false;
+
+music.volume = 0.35;
+
+function startJourney() {
+  document.getElementById("letterSection")
+    .scrollIntoView({ behavior: "smooth" });
+
+  fireworks(12);
+}
+
+function openLetter() {
+  document.getElementById("letter").style.display = "block";
+  document.getElementById("letterHint").style.display = "none";
+  document.getElementById("envelope").textContent = "💖";
+
+  playMusic();
+  fireworks(15);
+}
+
+async function playMusic() {
+  try {
+    await music.play();
+    usingLocalMusic = true;
+    musicBtn.textContent = "🔊";
+  } catch {
+    musicPanel.classList.add("open");
+  }
+}
+
+musicBtn.addEventListener("click", () => {
+  if (usingLocalMusic) {
+    if (music.paused) {
+      music.play().catch(() => {
+        musicPanel.classList.add("open");
       });
-    });
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-
-    document.querySelectorAll(".section").forEach((section) => {
-      observer.observe(section);
-    });
-
-    const heartIcons = ["💗", "💕", "💖", "🌸", "✨"];
-
-    function createHeart(x, y, fromBottom = false) {
-      const heart = document.createElement("div");
-      heart.className = "floating-heart";
-      heart.textContent =
-        heartIcons[Math.floor(Math.random() * heartIcons.length)];
-
-      const size = 16 + Math.random() * 18;
-      const duration = 5 + Math.random() * 4;
-
-      heart.style.left = `${x}px`;
-      heart.style.bottom = fromBottom ? "-40px" : `${window.innerHeight - y}px`;
-      heart.style.fontSize = `${size}px`;
-      heart.style.animationDuration = `${duration}s`;
-
-      document.body.appendChild(heart);
-
-      setTimeout(() => heart.remove(), duration * 1000);
+      musicBtn.textContent = "🔊";
+    } else {
+      music.pause();
+      musicBtn.textContent = "🔇";
     }
+  } else {
+    musicPanel.classList.toggle("open");
+  }
+});
 
-    function createHeartBurst(x, y) {
-      for (let i = 0; i < 10; i++) {
-        setTimeout(() => {
-          const heart = document.createElement("div");
-          heart.className = "tap-heart";
-          heart.textContent =
-            heartIcons[Math.floor(Math.random() * heartIcons.length)];
-          heart.style.left = `${x + (Math.random() - 0.5) * 100}px`;
-          heart.style.top = `${y + (Math.random() - 0.5) * 60}px`;
-          document.body.appendChild(heart);
+const giftMessages = [
+  "ขอให้เงินเข้าเก่งกว่าที่เงินออกนะค้าบ 💸",
+  "ขอให้ทุกความตั้งใจของหนูค่อย ๆ เป็นจริงนะ 🌷",
+  "ขอให้หนูมีความสุขเยอะ ๆ เพราะรอยยิ้มของหนูน่ารักมาก 🤍"
+];
 
-          setTimeout(() => heart.remove(), 900);
-        }, i * 45);
-      }
+function openGift(index, button) {
+  const emojis = ["💸", "🌷", "🤍"];
+
+  button.textContent = emojis[index];
+
+  document.getElementById("giftMessage").textContent =
+    giftMessages[index];
+
+  fireworks(10);
+}
+
+const bulbs = document.querySelectorAll(".bulb");
+let litCount = 0;
+
+bulbs.forEach(bulb => {
+  bulb.addEventListener("click", () => {
+    if (bulb.classList.contains("lit")) return;
+
+    bulb.classList.add("lit");
+    litCount++;
+
+    document.getElementById("treeMessage").textContent =
+      `เปิดไฟแล้ว ${litCount}/6 ดวง`;
+
+    if (litCount === 6) {
+      document.getElementById("treeMessage").textContent =
+        "ต้นคริสต์มาสสว่างแล้ว! เหมือนวันที่มีหนูเลย ✨";
+
+      fireworks(30);
     }
+  });
+});
 
-    document.addEventListener("pointerdown", (event) => {
-      if (
-        event.target.closest("button") ||
-        event.target.closest(".modal-card")
-      ) {
-        return;
-      }
+const catMessages = [
+  "วันนี้เก่งมาก เอาไปเลยสิบคะแนน เหมียว!",
+  "เหนื่อยก็พัก งานไม่หนีไปไหนหรอก น่าเสียดายเนอะ",
+  "กินข้าวด้วย! แมวสั่งแล้วนะ 🐾",
+  "รับพลังงานดี ๆ จากแมวหนึ่งตัวไปเลย",
+  "ไม่ต้องเก่งทุกวันหรอก แค่นี้ก็เก่งมากแล้ว",
+  "มีคนเป็นห่วงอยู่นะ รู้ยัง เหมียว 🤍"
+];
 
-      const heart = document.createElement("div");
-      heart.className = "tap-heart";
-      heart.textContent = "💗";
-      heart.style.left = `${event.clientX}px`;
-      heart.style.top = `${event.clientY}px`;
+let lastCat = -1;
 
-      document.body.appendChild(heart);
-      setTimeout(() => heart.remove(), 900);
-    });
+function catTalk() {
+  let index;
 
-    setInterval(() => {
-      createHeart(
+  do {
+    index = Math.floor(Math.random() * catMessages.length);
+  } while (index === lastCat);
+
+  lastCat = index;
+
+  document.getElementById("catMessage").textContent =
+    catMessages[index];
+
+  fireworks(8);
+}
+
+function makeWish() {
+  document.getElementById("wishMessage").textContent =
+    "ขอให้คำอธิษฐานของหนูค่อย ๆ เป็นจริงนะ ⭐";
+
+  fireworks(25);
+}
+
+function finalSurprise() {
+  document.getElementById("finalNote").style.display = "block";
+  fireworks(60);
+}
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+    }
+  });
+}, { threshold: .12 });
+
+document.querySelectorAll(".card").forEach(card => {
+  observer.observe(card);
+});
+
+function createSnow() {
+  const snow = document.createElement("span");
+
+  snow.className = "snow";
+  snow.textContent = ["❄", "✧", "·"][Math.floor(Math.random() * 3)];
+
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.fontSize = 8 + Math.random() * 17 + "px";
+
+  const duration = 5 + Math.random() * 6;
+  snow.style.animationDuration = duration + "s";
+
+  document.body.appendChild(snow);
+
+  setTimeout(() => snow.remove(), duration * 1000);
+}
+
+const reducedMotion = window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches;
+
+if (!reducedMotion) {
+  setInterval(createSnow, 350);
+}
+
+function createSparkle(x, y) {
+  if (reducedMotion) return;
+
+  const sparkle = document.createElement("span");
+
+  sparkle.className = "sparkle";
+
+  sparkle.textContent =
+    ["✨", "⭐", "🤍", "✦"][Math.floor(Math.random() * 4)];
+
+  sparkle.style.left = x + "px";
+  sparkle.style.top = y + "px";
+  sparkle.style.fontSize = 15 + Math.random() * 15 + "px";
+
+  document.body.appendChild(sparkle);
+
+  setTimeout(() => sparkle.remove(), 900);
+}
+
+document.addEventListener("pointerdown", event => {
+  createSparkle(event.clientX, event.clientY);
+});
+
+function fireworks(count) {
+  if (reducedMotion) return;
+
+  for (let i = 0; i < count; i++) {
+    setTimeout(() => {
+      createSparkle(
         Math.random() * window.innerWidth,
-        window.innerHeight + 20,
-        true
+        Math.random() * window.innerHeight
       );
-    }, 1100);
-  </script>
+    }, i * 45);
+  }
+}
+</script>
+
 </body>
 </html>
